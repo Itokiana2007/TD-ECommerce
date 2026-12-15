@@ -2,6 +2,8 @@
 
 use App\Controllers\HomeController;
 use App\Controllers\AdminProduitController;
+require_once __DIR__ . '/../Controllers/ProduitController.php';
+require_once __DIR__ . '/../Controllers/HomeController.php';
 
 Flight::route('GET /', [HomeController::class, 'index']);
 
@@ -24,10 +26,6 @@ Flight::route('POST /admin/produits/@id/photos', [AdminProduitController::class,
 // supp photo
 Flight::route('POST /admin/produits/photos/@photoId/supprimer', [AdminProduitController::class, 'deletePhoto']);
 
-require_once __DIR__ . '/../Controllers/ProduitController.php';
-require_once __DIR__ . '/../Controllers/HomeController.php';
-
-Flight::route('GET /', [HomeController::class, 'index']);
 
 $produitController = new ProduitController();
 // liste produits
