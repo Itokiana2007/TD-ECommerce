@@ -12,12 +12,20 @@ class AdminProduitController
         Flight::render('admin/produits/liste', ['produits' => $produits]);
     }
 
+    // public function ajoutForm(): void
+    // {
+    //     Flight::render('admin/produits/form', [
+    //         'categories' => (new CategorieModel(Flight::db()))->findAll(),
+    //     ]);
+    // }
     public function ajoutForm(): void
     {
         Flight::render('admin/produits/form', [
+            'produit' => null,
             'categories' => (new CategorieModel(Flight::db()))->findAll(),
         ]);
     }
+
 
     public function ajoutTraitement(): void
     {
