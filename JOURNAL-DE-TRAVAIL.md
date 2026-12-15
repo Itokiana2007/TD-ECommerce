@@ -38,9 +38,9 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | 1 | Table `categorie`, menu issu de la base | ETU004854 | | Fait | Categorie |
 | 2 | Table `produit`, liste des produits d'une catégorie |ETU004643 | | Fait |Page produit vue |
 | 3 | Fiche produit | ETU004643 | | Fait | produit by id |
-| 4 | Backoffice : ajout et liste | | | | |
-| 5 | Backoffice : modification | | | | |
-| 6 | Backoffice : suppression, photos multiples | | | | |
+| 4 | Backoffice : ajout et liste | ETU004854 | | termine | |
+| 5 | Backoffice : modification | ETU004854 | | termine | ||
+| 6 | Backoffice : suppression, photos multiples | ETU004854 | | termine | |
 | 7 | CRUD catégorie, validations | ETU004643| | Fait | fonction CRUD categorie |
 
 ---

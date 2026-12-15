@@ -1,12 +1,17 @@
 <?php
 
+
+namespace app\Controllers;
+use Flight;
+use app\Models\ProduitModel;
+
 require_once __DIR__ . '/../Models/ProduitModel.php';
 
 class ProduitController
 {
     public function index()
     {
-        $produits = Produit::getAll();
+        $produits = ProduitModel::getAll();
 
         Flight::render('produits', [
             'produits' => $produits
@@ -14,7 +19,7 @@ class ProduitController
     }
     // Afficher la fiche d'un produit
     public function show($id){
-        $produit = Produit::getById($id);
+        $produit = ProduitModel::getById($id);
         if (!$produit) {
             Flight::notFound();
             return;

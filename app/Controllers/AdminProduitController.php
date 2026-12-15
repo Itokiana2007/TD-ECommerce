@@ -173,4 +173,57 @@ class AdminProduitController
             unlink($realFullPath);
         }
     }
+
+    public function editForm(int $id): void
+{
+    $produit = $this->produitModel->findById($id);
+    if (!$produit) {
+        Flight::redirect('/admin/produits');
+        return;
+    }
+
+    Flight::render('admin/produits/form', [
+        'produit'    => $produit,
+        'categories' => $this->categorieModel->findAll(),
+        'photos'     => $this->photoModel->getByProduit($id),
+    ]);
+}
+
+public function editTraitement(int $id): void
+{
+    $produit = $this->produitModel->findById($id);
+    if (!$produit) {
+        Flight::redirect('/admin/produits');
+        return;
+    }
+
+    $d = Flight::request()->data;
+    $photo = $produit['photo'] ?? null;
+
+    // Remplacement éventuel de la photo principale
+    $nouvellePhoto = $this->uploadSinglePhoto($_FILES['photo'] ?? null);
+    if ($nouvellePhoto !== null) {
+        if (!empty($photo)) {
+            $this->removeFileFromDisk('uploads/' . $photo);
+        }
+        $photo = $nouvellePhoto;
+    }
+
+    $this->produitModel->update(
+        $id,
+        trim($d->nom ?? ''),
+        (float) ($d->prix ?? 0),
+        trim($d->description ?? ''),
+        (int) ($d->note ?? 0),
+        $photo,
+        (int) ($d->categorie_id ?? 0)
+    );
+
+    // Ajout de nouvelles photos multiples
+    if (!empty($_FILES['photos'])) {
+        $this->saveUploadedPhotos($id, $_FILES['photos']);
+    }
+
+    Flight::redirect('/admin/produits/' . $id . '/edit');
+}
 }
