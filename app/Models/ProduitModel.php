@@ -32,22 +32,6 @@ class ProduitModel
         $st = $this->db->prepare($sql);
         $st->execute([$nom, $prix, $description, $note, $photo, $categorieId]);
         return (int) $this->db->lastInsertId();
-
-class Produit
-{
-    public static function getAll()
-    {
-        $db = Flight::db();
-
-        $sql = "SELECT 
-                    p.*,
-                    c.nom AS categorie
-                FROM produit p
-                JOIN categorie c ON p.categorie_id = c.id";
-
-        $stmt = $db->query($sql);
-
-        return $stmt->fetchAll(PDO::FETCH_ASSOC);
     }
     public static function getById($id){
         $db = Flight::db();
@@ -66,4 +50,20 @@ class Produit
 
         return $produit ?: null;
     }
+    public static function getAll()
+    {
+        $db = Flight::db();
+
+        $sql = "SELECT 
+                    p.*,
+                    c.nom AS categorie
+                FROM produit p
+                JOIN categorie c ON p.categorie_id = c.id";
+
+        $stmt = $db->query($sql);
+
+        return $stmt->fetchAll(PDO::FETCH_ASSOC);
+    }
 }
+    
+ 
