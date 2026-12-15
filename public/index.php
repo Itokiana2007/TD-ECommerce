@@ -16,7 +16,4 @@ Flight::view()->set('categories', (new CategorieModel(Flight::db()))->findAll())
 
 require __DIR__ . '/../app/config/routes.php';
 
-ini_set('display_errors', '1');
-error_reporting(E_ALL);
-
 Flight::start();
