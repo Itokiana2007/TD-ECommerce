@@ -12,21 +12,21 @@
 # ÉTAPE 0 — Mise en place et configuration
 
 ## 0.1 Préparation du projet
-- [ ] Vérifier l'arborescence du projet
-- [ ] Vérifier `composer.json`
-- [ ] Installer les dépendances avec `composer install`
-- [ ] Générer l'autoload avec `composer dump-autoload`
-- [ ] Vérifier le chargement de FlightPHP
+- [X] Vérifier l'arborescence du projet
+- [X] Vérifier `composer.json`
+- [X] Installer les dépendances avec `composer install`
+- [X] Générer l'autoload avec `composer dump-autoload`
+- [X] Vérifier le chargement de FlightPHP
 
 ## 0.2 Configuration
-- [ ] Remplir `app/config/config.php`
-- [ ] Configurer la connexion PDO SQLite
-- [ ] Configurer les paramètres PDO
-- [ ] Configurer le chemin des vues
-- [ ] Configurer les chemins nécessaires au projet
-- [ ] Remplir `app/config/routes.php`
-- [ ] Organiser le chargement des routes et de la configuration dans `public/index.php`
-- [ ] Configurer le démarrage de FlightPHP
+- [X] Remplir `app/config/config.php`
+- [X] Configurer la connexion PDO SQLite
+- [X] Configurer les paramètres PDO
+- [X] Configurer le chemin des vues
+- [X] Configurer les chemins nécessaires au projet
+- [X] Remplir `app/config/routes.php`
+- [X] Organiser le chargement des routes et de la configuration dans `public/index.php`
+- [X] Configurer le démarrage de FlightPHP
 
 ## 0.3 Préparation du template
 - [ ] Copier les assets Hexashop dans `public/assets/`
