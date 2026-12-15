@@ -2,13 +2,13 @@
 namespace App\Models;
 
 use PDO;
-
+use Flight;
 class ProduitModel
 {
     public function __construct(private PDO $db)
     {
     }
-    
+
     // supp
     public function delete(int $id): bool
     {
@@ -32,9 +32,7 @@ class ProduitModel
         $st = $this->db->prepare($sql);
         $st->execute([$nom, $prix, $description, $note, $photo, $categorieId]);
         return (int) $this->db->lastInsertId();
-
-class Produit
-{
+    }
     public static function getAll()
     {
         $db = Flight::db();
@@ -66,4 +64,13 @@ class Produit
 
         return $produit ?: null;
     }
+
+    public function findByCategorie(int $categorieId): array
+{
+    $stmt = $this->db->prepare(
+        'SELECT * FROM produits WHERE categorie_id = :categorie_id ORDER BY id DESC'
+    );
+    $stmt->execute(['categorie_id' => $categorieId]);
+    return $stmt->fetchAll(\PDO::FETCH_ASSOC);
+}
 }
