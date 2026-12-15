@@ -41,7 +41,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | 4 | Backoffice : ajout et liste | | | | |
 | 5 | Backoffice : modification | | | | |
 | 6 | Backoffice : suppression, photos multiples | | | | |
-| 7 | CRUD catégorie, validations | | | | |
+| 7 | CRUD catégorie, validations | ETU004643| | Fait | fonction CRUD categorie |
 
 ---
 
