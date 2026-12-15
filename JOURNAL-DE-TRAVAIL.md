@@ -35,10 +35,10 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | Étape | Tâche | Responsable principal | Aide apportée par | Statut | Commits (hash courts) |
 |---|---|---|---|---|---|
 | 0 | Installation FlightPHP, layout, header, footer, chemins `/assets` | | | | |
-| 1 | Table `categorie`, menu issu de la base | ETU004854 | | Fait | Categorie |
+| 1 | Table `categorie`, menu issu de la base | ETU004854 | | terminé | Categorie |
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
-| 4 | Backoffice : ajout et liste | | | | |
+| 4 | Backoffice : ajout et liste | ETU004854 | aidee par Claude pour la fonction ajoutTraitement au niveau de a photo | terminé |  | 
 | 5 | Backoffice : modification | | | | |
 | 6 | Backoffice : suppression, photos multiples | | | | |
 | 7 | CRUD catégorie, validations | | | | |
