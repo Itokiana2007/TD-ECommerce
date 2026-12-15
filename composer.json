@@ -1,0 +1,11 @@
+{
+    "name": "td/ecommerce-flightphp",
+    "require": {
+        "flightphp/core": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
