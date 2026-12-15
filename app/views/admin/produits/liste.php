@@ -11,6 +11,9 @@
     <td><?= htmlspecialchars($p['nom']) ?></td>
     <td><?= number_format($p['prix'], 2) ?></td>
     <td><?= htmlspecialchars($p['categorie_nom']) ?></td>
+    <td><form action="/admin/produits/<?= (int) $produit['id'] ?>/supprimer" method="POST" style="display:inline;" onsubmit="return confirm('Supprimer ce produit et toutes ses photos ?');">
+    <button type="submit">Supprimer</button>
+</form></td>
   </tr>
   <?php endforeach; ?>
 </table>

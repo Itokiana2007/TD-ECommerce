@@ -8,6 +8,13 @@ class ProduitModel
     public function __construct(private PDO $db)
     {
     }
+    
+    // supp
+    public function delete(int $id): bool
+    {
+        $stmt = $this->db->prepare('DELETE FROM produits WHERE id = :id');
+        return $stmt->execute(['id' => $id]);
+    }
 
     // get tous les produits avec leur categorie
     public function findAllAvecCategorie(): array

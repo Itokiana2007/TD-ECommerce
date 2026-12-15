@@ -1,3 +1,11 @@
+CREATE TABLE IF NOT EXISTS produit_photos (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    produit_id INTEGER NOT NULL,
+    chemin VARCHAR(255) NOT NULL,
+    FOREIGN KEY (produit_id) REFERENCES produits(id) ON DELETE CASCADE
+);
+
+
 CREATE TABLE categorie (
     id INTEGER PRIMARY KEY AUTOINCREMENT,
     nom TEXT

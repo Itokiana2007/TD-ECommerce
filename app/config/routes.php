@@ -12,3 +12,14 @@ Flight::route('GET /admin/produits/ajout',  [AdminProduitController::class, 'ajo
 
 // traitement de l'ajout d'un produit 
 Flight::route('POST /admin/produits/ajout', [AdminProduitController::class, 'ajoutTraitement']);
+
+// supp un produit
+Flight::route('POST admin/produits/@id/supprimer', [AdminProduitController::class, 'delete']);
+
+
+// ajout de photos
+Flight::route('POST /admin/produits/@id/photos', [AdminProduitController::class, 'uploadSinglePhoto']);
+
+// supp photo
+Flight::route('POST /admin/produits/photos/@photoId/supprimer', [AdminProduitController::class, 'deletePhoto']);
+
