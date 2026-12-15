@@ -39,7 +39,7 @@ Une ligne par étape du sujet. Le statut prend l'une des valeurs : `à faire`, `
 | 2 | Table `produit`, liste des produits d'une catégorie | | | | |
 | 3 | Fiche produit | | | | |
 | 4 | Backoffice : ajout et liste | ETU004854 | aidee par Claude pour la fonction ajoutTraitement au niveau de a photo | terminé | Produits au niveau de l'admin | 
-| 5 | Backoffice : modification |  ETU004854 || terminé | Modification de Produits au niveau de l'admin | 
+| 5 | Backoffice : modification |  ETU004854 | terminé | Modification de Produits au niveau de l'admin | 
 | 6 | Backoffice : suppression, photos multiples | | | | |
 | 7 | CRUD catégorie, validations | | | | |
 
