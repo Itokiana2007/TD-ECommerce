@@ -12,4 +12,15 @@ class ProduitController
             'produits' => $produits
         ]);
     }
+    // Afficher la fiche d'un produit
+    public function show($id){
+        $produit = Produit::getById($id);
+        if (!$produit) {
+            Flight::notFound();
+            return;
+        }
+        Flight::render('fiche', [
+            'produit' => $produit
+        ]);
+    }
 }
